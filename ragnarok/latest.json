@@ -42,5 +42,14 @@
       "archive_sha256": "c2ff5cbf9c512c89a6560059f018b9d53a6f45eed192bfde7842d454eb14377f",
       "home_revision": 9
     }
-  ]
+  ],
+  "launcher": {
+    "title_id": "000400000F565800",
+    "version": 1,
+    "feed": "ragnarok/stable.txt",
+    "cia_sha256": "5c058327babd2640d3fa7c2e96d1e61f51793518436b43785285372a9486c365",
+    "full_zip_sha256": "5348f1030874807a4c2f6c4af33139d97a147e65090ef38d52053139512e1383",
+    "addon_zip_sha256": "0f740b75745c4a36b28e6591126d181662749caed40d70c29b07922a3e9c1847",
+    "status": "emulator-tested"
+  }
 }
