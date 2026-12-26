@@ -6,7 +6,11 @@ Mốc Việt hóa **1.0 chính thức** dùng **VV09** trên port **0.137**. Cá
 
 ## Dành cho người chơi
 
-**Cập nhật tự động trên 3DS chưa hoạt động.** Nút cập nhật trong game VV09 vẫn trỏ tới nguồn của tác giả và có thể ghi đè bản dịch. Hãy sao lưu `3ds/ro3ds` trước khi cập nhật thủ công.
+1. Sao lưu thư mục `3ds/ro3ds`. Nếu đã cài game VV09 bằng CIA, dùng FBI cài thêm **Ragnarok-Update.cia**. Nếu cài mới, chép `3ds` và `cia` vào gốc thẻ rồi cài cả hai CIA.
+2. Mở **Ragnarok 3DS Update** (biểu tượng mũi tên) trên HOME để kiểm tra phiên bản trước khi chơi.
+3. Khi có bản mới, nhấn **A** để tải và cài hoặc **B** để bỏ qua. Cắm sạc và giữ thẻ trong máy khi cài.
+
+Biểu tượng game cũ mở thẳng trò chơi. Tránh nút cập nhật gốc trong game vì có thể mất bản dịch. Trình cập nhật hỗ trợ bản CIA và giữ các gói dữ liệu cũ trên thẻ. Chưa thử trên 3DS thật.
 
 ### Giữ nhân vật khi chuyển bản
 
@@ -22,8 +26,4 @@ Mốc Việt hóa **1.0 chính thức** dùng **VV09** trên port **0.137**. Cá
 
 ## Kênh cập nhật
 
-[Tệp thông tin phiên bản](ragnarok/latest.json) · [Đường dẫn JSON cho ứng dụng](https://raw.githubusercontent.com/ronvotri/3ds-port/main/ragnarok/latest.json)
-
-Khi kiểm tra phiên bản, dùng `build` và `revision` để phân biệt hai bản cùng tên 1.0. Trường `latest` mô tả bản Việt hóa hiện có. Khi `enabled` là `false` hoặc `packages` trống, ứng dụng phải bỏ qua bước tải và cho phép chơi ngoại tuyến. Hai mã SHA-256 trong `latest` dùng để đối chiếu CIA và 3DSX của VV09.
-
-Kho này chỉ lưu thông tin phiên bản. Chưa có gói cài tự động.
+Trình khởi động đọc [danh sách tệp có chữ ký](ragnarok/stable.txt). Hiện kênh ghi nhận bản CIA 10 của VV09 và chưa có gói mới hơn. [Thông tin đối chiếu](ragnarok/latest.json) có mã SHA-256 cho bộ full và bộ cài thêm. Việc sửa JSON riêng lẻ không kích hoạt cập nhật.
