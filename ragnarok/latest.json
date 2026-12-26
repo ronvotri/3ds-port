@@ -5,16 +5,27 @@
   "title_id": "000400000F565700",
   "baseline": {
     "version": "1.0",
-    "build": "VV07",
-    "port": "0.136"
+    "build": "VV09",
+    "revision": 9,
+    "port": "0.137",
+    "archive_sha256": "c2ff5cbf9c512c89a6560059f018b9d53a6f45eed192bfde7842d454eb14377f"
   },
   "latest": {
     "build": "VV09",
     "revision": 9,
     "port": "0.137",
     "cia_sha256": "7591687162f8f09a84721f904072ac8ae1465835ac8ee063ef245d5edf1fadca",
-    "3dsx_sha256": "f2ca40b592d2273614962f75a661ca8f4a1badd9fc95df0c7ab62a7f8334f90c"
+    "3dsx_sha256": "f2ca40b592d2273614962f75a661ca8f4a1badd9fc95df0c7ab62a7f8334f90c",
+    "version": "1.0"
   },
   "enabled": false,
-  "packages": []
+  "packages": [],
+  "legacy_baselines": [
+    {
+      "version": "1.0",
+      "build": "VV07",
+      "port": "0.136",
+      "revision": 7
+    }
+  ]
 }
