@@ -51,7 +51,8 @@
     "game_cia_sha256": "f11d2cdaddfa846419679023b8d67b573ef70345df0b45461c6982c9fd22fc66",
     "addon_zip_sha256": "a333fb5a86b0686c39fe50395e9e7b244909cf4ec3672555a82ae2430759d208",
     "status": "emulator-tested",
-    "home_icons_expected": 1
+    "home_icons_expected": 1,
+    "full_zip_sha256": "3af03351e604d66975695c9cc418ee5dde268d19380a69ebfa43a6d4f42fdb79"
   },
   "previous_launchers": [
     {
