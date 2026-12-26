@@ -8,15 +8,17 @@
     "build": "VV09",
     "revision": 9,
     "port": "0.137",
-    "archive_sha256": "c2ff5cbf9c512c89a6560059f018b9d53a6f45eed192bfde7842d454eb14377f"
+    "archive_sha256": "d8f1b52c32a1e02c61a3c6f23eb52426346b6ababc7f932cfd13377eaf61ce75",
+    "home_revision": 10
   },
   "latest": {
     "build": "VV09",
     "revision": 9,
     "port": "0.137",
-    "cia_sha256": "7591687162f8f09a84721f904072ac8ae1465835ac8ee063ef245d5edf1fadca",
-    "3dsx_sha256": "f2ca40b592d2273614962f75a661ca8f4a1badd9fc95df0c7ab62a7f8334f90c",
-    "version": "1.0"
+    "cia_sha256": "67f4a974658086454f004a3eeb865244e3dc642f081b23827475e375d5d74fee",
+    "3dsx_sha256": "5d9d39d7bfadee566b25b8deaeb37a37f1cfae8483a03ff5b12bc3a74278ae52",
+    "version": "1.0",
+    "home_revision": 10
   },
   "enabled": false,
   "packages": [],
@@ -26,6 +28,19 @@
       "build": "VV07",
       "port": "0.136",
       "revision": 7
+    }
+  ],
+  "display_name": "Ragnarok 3DS",
+  "previous_packages": [
+    {
+      "build": "VV09",
+      "revision": 9,
+      "port": "0.137",
+      "cia_sha256": "7591687162f8f09a84721f904072ac8ae1465835ac8ee063ef245d5edf1fadca",
+      "3dsx_sha256": "f2ca40b592d2273614962f75a661ca8f4a1badd9fc95df0c7ab62a7f8334f90c",
+      "version": "1.0",
+      "archive_sha256": "c2ff5cbf9c512c89a6560059f018b9d53a6f45eed192bfde7842d454eb14377f",
+      "home_revision": 9
     }
   ]
 }
