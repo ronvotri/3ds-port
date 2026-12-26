@@ -45,11 +45,23 @@
   ],
   "launcher": {
     "title_id": "000400000F565800",
-    "version": 1,
+    "version": 2,
     "feed": "ragnarok/stable.txt",
-    "cia_sha256": "5c058327babd2640d3fa7c2e96d1e61f51793518436b43785285372a9486c365",
-    "full_zip_sha256": "5348f1030874807a4c2f6c4af33139d97a147e65090ef38d52053139512e1383",
-    "addon_zip_sha256": "0f740b75745c4a36b28e6591126d181662749caed40d70c29b07922a3e9c1847",
-    "status": "emulator-tested"
-  }
+    "cia_sha256": "7aa253c324bcdb447abd3ca051b23eb961cf7182183c70fc0ad9ad3036d0c882",
+    "game_cia_sha256": "f11d2cdaddfa846419679023b8d67b573ef70345df0b45461c6982c9fd22fc66",
+    "addon_zip_sha256": "a333fb5a86b0686c39fe50395e9e7b244909cf4ec3672555a82ae2430759d208",
+    "status": "emulator-tested",
+    "home_icons_expected": 1
+  },
+  "previous_launchers": [
+    {
+      "title_id": "000400000F565800",
+      "version": 1,
+      "feed": "ragnarok/stable.txt",
+      "cia_sha256": "5c058327babd2640d3fa7c2e96d1e61f51793518436b43785285372a9486c365",
+      "full_zip_sha256": "5348f1030874807a4c2f6c4af33139d97a147e65090ef38d52053139512e1383",
+      "addon_zip_sha256": "0f740b75745c4a36b28e6591126d181662749caed40d70c29b07922a3e9c1847",
+      "status": "emulator-tested"
+    }
+  ]
 }
