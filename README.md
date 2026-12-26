@@ -1,4 +1,4 @@
-# Ragnarok Offline · Nintendo 3DS
+# Ragnarok 3DS
 
 **Việt hóa bởi Votri Valley**
 
@@ -10,7 +10,7 @@ Mốc Việt hóa **1.0 chính thức** dùng **VV09** trên port **0.137**. Cá
 
 ### Giữ nhân vật khi chuyển bản
 
-- **Đã có VV09** — Bạn đã dùng đúng bản 1.0 mới. Không cần cài lại.
+- **Đã có VV09** — Để đổi tên và banner trên HOME thành **Ragnarok 3DS**, dùng FBI cài đè CIA mới. Không cần chép lại dữ liệu game. Nếu dùng Homebrew Launcher, chép đè `3ds/ro3ds/ro3ds.3dsx` từ gói mới.
 - **Đang dùng VV07 hoặc VV08** — Tắt máy, sao lưu toàn bộ `3ds/ro3ds` sang PC. Gộp hai thư mục `3ds` và `cia` của bộ 1.0 VV09 vào gốc thẻ. Cài đè `RO3DS-VotriValley.cia` bằng FBI. Giữ thư mục game cũ trên thẻ.
 - Mở game từ HOME và kiểm tra nhân vật trước khi lưu. Nếu thiếu nhân vật, thoát game và giữ bản sao lưu.
 
