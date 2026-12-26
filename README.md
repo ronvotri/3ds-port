@@ -2,11 +2,17 @@
 
 **Việt hóa bởi Votri Valley**
 
-Kênh thông tin cập nhật cho bản Việt hóa. Mốc gốc là **1.0 (VV07)** trên port 0.136. Bản mới nhất đã ghi nhận là **VV09** trên port 0.137.
+Mốc Việt hóa **1.0 chính thức** dùng **VV09** trên port **0.137**. Các bản cập nhật sau lấy VV09 làm gốc. Bản từng phát hành với tên 1.0 trên port 0.136 được gọi là **VV07 cũ**.
 
 ## Dành cho người chơi
 
 **Cập nhật tự động trên 3DS chưa hoạt động.** Nút cập nhật trong game VV09 vẫn trỏ tới nguồn của tác giả và có thể ghi đè bản dịch. Hãy sao lưu `3ds/ro3ds` trước khi cập nhật thủ công.
+
+### Giữ nhân vật khi chuyển bản
+
+- **Đã có VV09** — Bạn đã dùng đúng bản 1.0 mới. Không cần cài lại.
+- **Đang dùng VV07 hoặc VV08** — Tắt máy, sao lưu toàn bộ `3ds/ro3ds` sang PC. Gộp hai thư mục `3ds` và `cia` của bộ 1.0 VV09 vào gốc thẻ. Cài đè `RO3DS-VotriValley.cia` bằng FBI. Giữ thư mục game cũ trên thẻ.
+- Mở game từ HOME và kiểm tra nhân vật trước khi lưu. Nếu thiếu nhân vật, thoát game và giữ bản sao lưu.
 
 ### Thay đổi ở VV09
 
@@ -18,6 +24,6 @@ Kênh thông tin cập nhật cho bản Việt hóa. Mốc gốc là **1.0 (VV07
 
 [Tệp thông tin phiên bản](ragnarok/latest.json) · [Đường dẫn JSON cho ứng dụng](https://raw.githubusercontent.com/ronvotri/3ds-port/main/ragnarok/latest.json)
 
-Trường `latest` mô tả bản Việt hóa hiện có. Khi `enabled` là `false` hoặc `packages` trống, ứng dụng phải bỏ qua bước tải và cho phép chơi ngoại tuyến. Hai mã SHA-256 trong `latest` dùng để đối chiếu CIA và 3DSX của VV09.
+Khi kiểm tra phiên bản, dùng `build` và `revision` để phân biệt hai bản cùng tên 1.0. Trường `latest` mô tả bản Việt hóa hiện có. Khi `enabled` là `false` hoặc `packages` trống, ứng dụng phải bỏ qua bước tải và cho phép chơi ngoại tuyến. Hai mã SHA-256 trong `latest` dùng để đối chiếu CIA và 3DSX của VV09.
 
 Kho này chỉ lưu thông tin phiên bản. Chưa có gói cài tự động.
