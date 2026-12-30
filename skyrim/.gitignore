@@ -6,3 +6,6 @@
 *.ilstrings
 *.swf
 *.osk
+dia-chi.txt
+nho-sha256.json
+__pycache__/

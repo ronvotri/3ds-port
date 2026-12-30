@@ -1,10 +1,17 @@
 # Skyrim New 3DS Việt hóa
 
-Đang chuẩn bị, **chưa có bản tải**.
+Bản thử. Mới chạy trên giả lập Azahar, **chưa thử trên máy thật**. Chỉ dành cho New 3DS / New 2DS XL.
 
-- Port: [OpenSK-New3DS](https://github.com/ponuno/OpenSK-New3DS) (MIT).
-- Chỉ dành cho New 3DS / New 2DS XL.
-- Bạn cần game Skyrim của chính mình.
+- `OpenSK-Skyrim-New3DS.cia`: phần máy, menu tiếng Việt. **Không kèm dữ liệu game.**
+- `SkyrimVH-CapNhat.cia`: mở trên máy để tải và cài bản CIA mới.
+
+Bạn cần game Skyrim của chính mình và tự chuyển dữ liệu thành thư mục `3ds/OpenSK` trên thẻ.
+Công cụ chuyển cho bản Steam (Special Edition) nằm trong `tools/`, hiện còn dành cho người rành máy tính.
+Phụ đề tiếng Việt là bản dịch của nhóm khác, không kèm ở đây.
+
+## Đẩy dữ liệu qua Wi-Fi
+Mở ftpd trên 3DS, chạy `tools/wifi/DayQuaWifi.bat` trên PC, gõ địa chỉ ftpd hiện ra. Chỉ tệp đã đổi mới được gửi.
+Script tìm dữ liệu ở `../../dist/SD/3ds/OpenSK` tính từ thư mục của nó.
 
 ## Tự sửa chữ
 Ghi câu muốn đổi vào `viethoa/sua-chu.tsv`, mỗi dòng một câu, cách nhau bằng phím Tab:
@@ -12,5 +19,10 @@ Ghi câu muốn đổi vào `viethoa/sua-chu.tsv`, mỗi dòng một câu, cách
     tên bảng chữ    mã chuỗi    câu tiếng Việt mới
 
 Công cụ ghép file này vào game sẽ được thêm sau.
+
+## Nguồn và ghi công
+- Port: [OpenSK-New3DS](https://github.com/ponuno/OpenSK-New3DS) của ponuno (MIT), dựa trên OpenSK.
+- Chữ trên màn: DejaVu Sans, Ubuntu Sans (giấy phép đi kèm trong CIA).
+- Ghi công biểu tượng HOME nằm trong CIA (CREDITS.txt).
 
 Không đăng file game hay bản dịch của người khác lên đây.
