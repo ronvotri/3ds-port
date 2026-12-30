@@ -1,0 +1,3 @@
+version=111
+url=https://raw.githubusercontent.com/ronvotri/3ds-port/main/diablo2/D2-VietHoa.cia
+sha256=2968e603bab470617ae2a2c5b17310e2934f7f20f0e75ad28c4fa61f5329615e
