@@ -32,3 +32,5 @@ Không đăng file game hay bản dịch của người khác lên đây.
 - Sửa vật có hoạt ảnh không chạy khi dùng dữ liệu bản Steam.
 - Sửa tường tháp Helgen không vỡ khi rồng tới.
 - App tự cập nhật chỉ thay CIA. Muốn có chữ và hoạt ảnh đã sửa phải chạy lại bộ vá và chép lại dữ liệu.
+- Đổi tên và hình ngoài màn HOME thành tên Skyrim 3DS.
+- Nới kho ảnh khi máy còn dư bộ nhớ, để bớt cảnh người thiếu tóc, thiếu chân (chưa kiểm trên máy thật).
