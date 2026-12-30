@@ -1,0 +1,18 @@
+SKYRIM NEW 3DS VIET HOA 1.0  (ban thu - chua kiem tren may that)
+
+Can co:
+  - Windows 10/11 64-bit, mang Internet, trong khoang 40 GB.
+  - Game Skyrim Special Edition cua chinh ban (Steam).
+  - Goi Viet hoa (tu tai rieng, khong kem o day).
+  - New 3DS / New 2DS XL da mod, co FBI.
+
+Lam 1 lan:
+  1. Giai nen goi nay ra mot thu muc (nen cung o dia voi game).
+  2. Keo thu muc game "Skyrim Special Edition" tha len file VIET-HOA.bat.
+  3. Khi duoc hoi, keo thu muc goi Viet hoa vao cua so roi nhan Enter.
+  4. Doi den chu XONG (co the hon 1 tieng).
+  5. Chep moi thu trong KETQUA\SD vao goc the nho.
+  6. Tren may mo FBI, cai file OpenSK-Skyrim-New3DS.cia trong thu muc cias.
+
+
+Port goc: github.com/ponuno/OpenSK-New3DS (MIT). Khong chia se thu muc KETQUA: trong do la du lieu game.

@@ -2,8 +2,8 @@
 
 Bản thử. Mới chạy trên giả lập Azahar, **chưa thử trên máy thật**. Chỉ dành cho New 3DS / New 2DS XL.
 
-- `OpenSK-Skyrim-New3DS.cia`: phần máy, menu tiếng Việt. **Không kèm dữ liệu game.**
-- `SkyrimVH-CapNhat.cia`: mở trên máy để tải và cài bản CIA mới.
+- `OpenSK-Skyrim-New3DS.cia`: phần máy, menu tiếng Việt, tự cập nhật. **Không kèm dữ liệu game.**
+- Mở game khi có Wi-Fi: tự kiểm tra bản mới, bấm A để cập nhật. Giữ B lúc mở để bỏ qua. Chỉ cập nhật file CIA, không đổi dữ liệu game.
 
 Bạn cần game Skyrim của chính mình và tự chuyển dữ liệu thành thư mục `3ds/OpenSK` trên thẻ.
 Công cụ chuyển cho bản Steam (Special Edition) nằm trong `tools/`, hiện còn dành cho người rành máy tính.

@@ -12,6 +12,57 @@ def parts(path):
     return [p for p in found if p.is_file()]
 
 
+def lz4_frame(src):
+    """Giai nen mot khung LZ4 bang Python thuan (khi may khong co module lz4)."""
+    if src[:4] != b"\x04\x22\x4d\x18":
+        raise ValueError("Not an LZ4 frame")
+    flg = src[4]
+    i = 7 + (8 if flg & 8 else 0) + (4 if flg & 1 else 0)
+    out = bytearray()
+    while True:
+        size = int.from_bytes(src[i:i + 4], "little")
+        i += 4
+        if not size:
+            return bytes(out)
+        raw, size = size & 0x80000000, size & 0x7FFFFFFF
+        end = i + size
+        if raw:
+            out += src[i:end]
+            i = end
+        while i < end:
+            token = src[i]
+            i += 1
+            n = token >> 4
+            if n == 15:
+                while True:
+                    c = src[i]
+                    i += 1
+                    n += c
+                    if c != 255:
+                        break
+            out += src[i:i + n]
+            i += n
+            if i >= end:
+                break
+            off = src[i] | src[i + 1] << 8
+            i += 2
+            n = token & 15
+            if n == 15:
+                while True:
+                    c = src[i]
+                    i += 1
+                    n += c
+                    if c != 255:
+                        break
+            n += 4
+            start = len(out) - off
+            if off >= n:
+                out += out[start:start + n]
+            else:
+                out += (out[start:] * (n // off + 1))[:n]
+        i = end + (4 if flg & 16 else 0)
+
+
 class BsaArchive:
     def __init__(self, path):
         self.path = Path(path)
@@ -52,8 +103,11 @@ class BsaArchive:
         if bool(flags & 4) == bool(size & 0x40000000):
             return raw
         if version == 105:
-            import lz4.frame
-            out = lz4.frame.decompress(raw[4:])
+            try:
+                import lz4.frame
+                out = lz4.frame.decompress(raw[4:])
+            except ImportError:
+                out = lz4_frame(raw[4:])
         else:
             out = zlib.decompress(raw[4:])
         if len(out) != struct.unpack_from("<I", raw)[0]:

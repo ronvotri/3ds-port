@@ -39,7 +39,13 @@ for p in sorted(game.glob("*.bsa")):
         archives.append(bsa105.BsaArchive(p))
 src = tmp / "src"
 shutil.rmtree(tmp, ignore_errors=True)
-shutil.copytree(vh / "Data", src / "Data")
+(src / "Data").mkdir(parents=True)
+# giao dien Viet hoa: tu goi rieng, hoac da cai san trong Data cua game
+for base in (vh / "Data", vh, game):
+    giao = next((p for p in base.glob("*") if p.is_dir() and p.name.lower() == "interface"), None)
+    if giao:
+        shutil.copytree(giao, src / "Data" / "interface")
+        break
 done = 0
 for new, old in THAY.items():
     for a in archives:
