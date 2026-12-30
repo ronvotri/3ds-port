@@ -5,7 +5,7 @@ Bản thử. Mới chạy trên giả lập Azahar, **chưa thử trên máy th�
 - `OpenSK-Skyrim-New3DS.cia`: phần máy, menu tiếng Việt, tự cập nhật. **Không kèm dữ liệu game.**
 - Mở game khi có Wi-Fi: tự kiểm tra bản mới, bấm A để cập nhật. Giữ B lúc mở để bỏ qua. Chỉ cập nhật file CIA, không đổi dữ liệu game.
 
-**Tải bộ vá:** [Skyrim3DS-VietHoa-1.0.zip](Skyrim3DS-VietHoa-1.0.zip) (Windows). Giải nén, đọc `HUONG-DAN.txt`, kéo thư mục game Skyrim SE của bạn thả lên `VIET-HOA.bat`.
+**Tải bộ vá:** [Skyrim3DS-VietHoa-1.1.zip](Skyrim3DS-VietHoa-1.1.zip) (Windows). Giải nén, đọc `HUONG-DAN.txt`, kéo thư mục game Skyrim SE của bạn thả lên `VIET-HOA.bat`.
 Mã nguồn của bộ vá nằm trong `tools/`.
 Phụ đề tiếng Việt là bản dịch của nhóm khác, không kèm ở đây.
 
@@ -26,3 +26,9 @@ Công cụ ghép file này vào game sẽ được thêm sau.
 - Ghi công biểu tượng HOME nằm trong CIA (CREDITS.txt).
 
 Không đăng file game hay bản dịch của người khác lên đây.
+
+## Bản 1.1
+- Sửa chữ tiếng Việt bị mất ở nhật ký và các menu.
+- Sửa vật có hoạt ảnh không chạy khi dùng dữ liệu bản Steam.
+- Thêm lưới an toàn cho tường tháp Helgen (chưa kiểm trên máy thật).
+- App tự cập nhật chỉ thay CIA. Muốn có chữ và hoạt ảnh đã sửa phải chạy lại bộ vá và chép lại dữ liệu.
