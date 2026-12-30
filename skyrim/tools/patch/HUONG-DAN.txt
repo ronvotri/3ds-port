@@ -1,18 +1,19 @@
-SKYRIM NEW 3DS VIET HOA 1.0  (ban thu - chua kiem tren may that)
+﻿SKYRIM NEW 3DS VIỆT HÓA 1.0  (bản thử - chưa kiểm trên máy thật)
 
-Can co:
-  - Windows 10/11 64-bit, mang Internet, trong khoang 40 GB.
-  - Game Skyrim Special Edition cua chinh ban (Steam).
-  - Goi Viet hoa (tu tai rieng, khong kem o day).
-  - New 3DS / New 2DS XL da mod, co FBI.
+Cần có:
+  - Windows 10/11 64-bit, mạng Internet, trống khoảng 40 GB.
+  - Game Skyrim Special Edition của chính bạn (Steam).
+  - Gói Việt hóa (tự tải riêng, không kèm ở đây).
+  - New 3DS / New 2DS XL đã mod, có FBI.
 
-Lam 1 lan:
-  1. Giai nen goi nay ra mot thu muc (nen cung o dia voi game).
-  2. Keo thu muc game "Skyrim Special Edition" tha len file VIET-HOA.bat.
-  3. Khi duoc hoi, keo thu muc goi Viet hoa vao cua so roi nhan Enter.
-  4. Doi den chu XONG (co the hon 1 tieng).
-  5. Chep moi thu trong KETQUA\SD vao goc the nho.
-  6. Tren may mo FBI, cai file OpenSK-Skyrim-New3DS.cia trong thu muc cias.
+Làm 1 lần:
+  1. Giải nén gói này ra một thư mục (nên cùng ổ đĩa với game).
+  2. Kéo thư mục game "Skyrim Special Edition" thả lên file VIET-HOA.bat.
+  3. Khi được hỏi, kéo thư mục gói Việt hóa vào cửa sổ rồi nhấn Enter.
+  4. Đợi đến chữ XONG (có thể hơn 1 tiếng).
+  5. Chép mọi thứ trong KETQUA\SD vào gốc thẻ nhớ.
+  6. Trên máy mở FBI, cài file OpenSK-Skyrim-New3DS.cia trong thư mục cias.
 
+Cập nhật về sau: mở game khi có Wi-Fi, có bản mới thì bấm A.
 
-Port goc: github.com/ponuno/OpenSK-New3DS (MIT). Khong chia se thu muc KETQUA: trong do la du lieu game.
+Port gốc: github.com/ponuno/OpenSK-New3DS (MIT). Không chia sẻ thư mục KETQUA: trong đó là dữ liệu game.

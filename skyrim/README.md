@@ -5,8 +5,8 @@ Bản thử. Mới chạy trên giả lập Azahar, **chưa thử trên máy th�
 - `OpenSK-Skyrim-New3DS.cia`: phần máy, menu tiếng Việt, tự cập nhật. **Không kèm dữ liệu game.**
 - Mở game khi có Wi-Fi: tự kiểm tra bản mới, bấm A để cập nhật. Giữ B lúc mở để bỏ qua. Chỉ cập nhật file CIA, không đổi dữ liệu game.
 
-Bạn cần game Skyrim của chính mình và tự chuyển dữ liệu thành thư mục `3ds/OpenSK` trên thẻ.
-Công cụ chuyển cho bản Steam (Special Edition) nằm trong `tools/`, hiện còn dành cho người rành máy tính.
+**Tải bộ vá:** [Skyrim3DS-VietHoa-1.0.zip](Skyrim3DS-VietHoa-1.0.zip) (Windows). Giải nén, đọc `HUONG-DAN.txt`, kéo thư mục game Skyrim SE của bạn thả lên `VIET-HOA.bat`.
+Mã nguồn của bộ vá nằm trong `tools/`.
 Phụ đề tiếng Việt là bản dịch của nhóm khác, không kèm ở đây.
 
 ## Đẩy dữ liệu qua Wi-Fi
