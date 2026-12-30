@@ -33,5 +33,4 @@ Không đăng file game hay bản dịch của người khác lên đây.
 - Sửa tường tháp Helgen không vỡ khi rồng tới.
 - App tự cập nhật chỉ thay CIA. Muốn có chữ và hoạt ảnh đã sửa phải chạy lại bộ vá và chép lại dữ liệu.
 - Đổi tên và hình ngoài màn HOME thành tên Skyrim 3DS.
-- Nới kho ảnh khi máy còn dư bộ nhớ, để bớt cảnh người thiếu tóc, thiếu chân (chưa kiểm trên máy thật).
 - Logo Skyrim ở icon và banner là nhãn hiệu của Bethesda; dự án này là bản do người hâm mộ làm, không liên quan đến Bethesda.
