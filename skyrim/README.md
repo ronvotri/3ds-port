@@ -34,3 +34,10 @@ Không đăng file game hay bản dịch của người khác lên đây.
 - App tự cập nhật chỉ thay CIA. Muốn có chữ và hoạt ảnh đã sửa phải chạy lại bộ vá và chép lại dữ liệu.
 - Đổi tên và hình ngoài màn HOME thành tên Skyrim 3DS.
 - Logo Skyrim ở icon và banner là nhãn hiệu của Bethesda; dự án này là bản do người hâm mộ làm, không liên quan đến Bethesda.
+
+## Bản 1.0.1
+
+- Rớt mạng khi đang cập nhật thì tự nối lại và tải tiếp từ chỗ dở, mở game lần sau cũng tải tiếp.
+- Tải chưa xong thì dừng lại chờ bấm nút, không tự vào game.
+
+Bản đang cài phải tải lần này bằng cách cũ. Nếu kẹt, cài tay file `.cia` bằng FBI, save giữ nguyên.

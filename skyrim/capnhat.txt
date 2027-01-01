@@ -1,3 +1,3 @@
-version=7
+version=8
 url=https://raw.githubusercontent.com/ronvotri/3ds-port/main/skyrim/OpenSK-Skyrim-New3DS.cia
-sha256=0c19f9db747c061c0c4dda7d2dcf1c3fe59597d2c4ad027a023678d6e5662eaf
+sha256=58dd964d0c1615b47f31d75a7336f2cd253577b0b19d5a01af88d58d19ba00dc
